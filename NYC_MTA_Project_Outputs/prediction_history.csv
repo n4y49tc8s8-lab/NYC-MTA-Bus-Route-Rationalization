@@ -1,0 +1,5 @@
+timestamp,hour,stop_sequence,weekday,day_type,route_id,trip_type,stop_id,direction_id,predicted_ridership
+2026-11-26 23:29:49,0,17,Sunday,weekend,B1,express,300041,0,2.3102604099862054
+2026-11-26 23:30:03,0,17,Sunday,weekend,B1,express,300041,0,2.310260409986205
+2026-11-26 23:30:03,0,17,Sunday,weekend,B1,express,300041,0,2.3102604099862054
+2026-11-26 23:30:03,0,17,Sunday,weekend,B1,express,300041,0,2.3102604099862054

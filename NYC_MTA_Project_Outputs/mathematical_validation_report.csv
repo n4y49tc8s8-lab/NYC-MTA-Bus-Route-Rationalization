@@ -1,0 +1,62 @@
+Test,Status,Details
+Dataset loaded,PASS,"Shape: (50000, 10)"
+Required columns present,PASS,All expected dataset columns checked.
+No duplicate rows after cleaning,PASS,Duplicates remaining: 0
+No missing target in valid dataset,PASS,"Valid records: 48,500"
+No negative ridership values,PASS,
+Hours within 0-23,PASS,Hour range: 0 - 23
+Ridership values are finite,PASS,
+Mean calculation,PASS,
+Median calculation,PASS,
+Standard deviation calculation,PASS,
+Random Forest pipeline exists,PASS,
+Training and testing features match,PASS,
+Target excluded from model features,PASS,
+Month excluded from model features,PASS,
+Train and test records do not overlap,PASS,"Train: 38800, Test: 9700"
+Predictions are finite,PASS,
+Prediction count matches test records,PASS,
+Recalculated predictions match original predictions,PASS,
+MAE mathematical formula,PASS,
+RMSE mathematical formula,PASS,
+R-squared mathematical formula,PASS,
+MAE matches saved model metric,PASS,
+RMSE matches saved model metric,PASS,
+R2 matches saved model metric,PASS,
+Random Forest improves MAE over baseline,PASS,
+Random Forest improves RMSE over baseline,PASS,
+Random Forest improves R2 over baseline,PASS,
+Residuals calculated correctly,PASS,
+Residual MAE equals model MAE,PASS,
+Residual RMSE equals model RMSE,PASS,
+Feature importance values are non-negative,PASS,
+Feature importance values are finite,PASS,
+Feature importance sums approximately to one,PASS,
+KMeans generated four clusters,PASS,
+Every route has a cluster assignment,PASS,
+Every cluster contains at least one route,PASS,
+Clustered route count matches route features,PASS,
+Silhouette score is within mathematical range,PASS,Score: 0.5280
+All valid records analyzed,PASS,
+Every record has a detection label,PASS,
+Anomaly and normal counts add up,PASS,
+Anomaly percentage is close to configured contamination,PASS,Observed: 3.00%
+Anomaly scores are finite,PASS,
+Anomalies have lower average decision scores,PASS,
+Route count matches independent aggregation,PASS,
+Route average ridership is mathematically correct,PASS,
+Route median ridership is mathematically correct,PASS,
+Route maximum ridership is mathematically correct,PASS,
+Output file: project_summary.csv,PASS,Exists and is non-empty
+Output file: route_performance.csv,PASS,Exists and is non-empty
+Output file: route_clusters.csv,PASS,Exists and is non-empty
+Output file: cluster_profile.csv,PASS,Exists and is non-empty
+Output file: anomaly_results.csv,PASS,Exists and is non-empty
+Output file: route_anomalies.csv,PASS,Exists and is non-empty
+Output file: model_predictions.csv,PASS,Exists and is non-empty
+Output file: feature_importance.csv,PASS,Exists and is non-empty
+Output file: model_comparison.csv,PASS,Exists and is non-empty
+Output file: random_forest_model.pkl,PASS,Exists and is non-empty
+Output file: kmeans_model.pkl,PASS,Exists and is non-empty
+Output file: route_scaler.pkl,PASS,Exists and is non-empty
+Output file: isolation_forest_model.pkl,PASS,Exists and is non-empty

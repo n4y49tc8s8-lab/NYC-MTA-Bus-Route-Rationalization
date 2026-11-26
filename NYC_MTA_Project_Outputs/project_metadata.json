@@ -1,0 +1,15 @@
+{
+    "project_title": "NYC MTA Bus Ridership Analysis",
+    "dataset": "MTA Bus Stop Ridership Estimates - Beginning 2024",
+    "dataset_id": "fvdm-uavx",
+    "dataset_sample_rows": 50000,
+    "valid_ridership_records": 48500,
+    "routes_analysed": 220,
+    "stops_analysed": 379,
+    "random_forest_MAE": 19.229578769909697,
+    "random_forest_RMSE": 39.30286636105511,
+    "random_forest_R2": 0.7509790476343895,
+    "route_clusters": 4,
+    "anomalies_detected": 1455,
+    "created_on": "2026-11-26 21:23:46"
+}

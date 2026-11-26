@@ -1,0 +1,2 @@
+dataset_rows_loaded,dataset_columns,rows_after_deduplication,missing_ridership,valid_ridership_records,unique_routes,unique_stops,random_forest_mae,random_forest_rmse,random_forest_r2,baseline_mae,baseline_rmse,baseline_r2,anomaly_count
+50000,10,50000,1500,48500,220,379,19.2295787699097,39.30286636105511,0.7509790476343895,38.36627993410565,78.76122171867065,-2.8388306793747375e-05,1455
